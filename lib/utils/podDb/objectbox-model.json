@@ -1,0 +1,69 @@
+{
+  "_note1": "KEEP THIS FILE! Check it into a version control system (VCS) like git.",
+  "_note2": "ObjectBox manages crucial IDs for your object model. See docs for details.",
+  "_note3": "If you have VCS merge conflicts, you must resolve them according to ObjectBox docs.",
+  "entities": [
+    {
+      "id": "1:2809158947469845471",
+      "lastPropertyId": "8:3560458280272676547",
+      "name": "Person",
+      "properties": [
+        {
+          "id": "1:1808748124734776275",
+          "name": "id",
+          "type": 6,
+          "flags": 1
+        },
+        {
+          "id": "2:7469499249639495603",
+          "name": "dockNo",
+          "type": 9,
+          "flags": 2080,
+          "indexId": "1:2154683131933491783"
+        },
+        {
+          "id": "3:2921896284121837255",
+          "name": "dockDt",
+          "type": 9
+        },
+        {
+          "id": "4:3602160014419518661",
+          "name": "tripSheetNo",
+          "type": 9
+        },
+        {
+          "id": "5:3733374418875568265",
+          "name": "podImagePaths",
+          "type": 30
+        },
+        {
+          "id": "6:5166272348412708998",
+          "name": "status",
+          "type": 9
+        },
+        {
+          "id": "7:7472956384213652448",
+          "name": "buttonName",
+          "type": 9
+        },
+        {
+          "id": "8:3560458280272676547",
+          "name": "apiStatusIndex",
+          "type": 6
+        }
+      ],
+      "relations": []
+    }
+  ],
+  "lastEntityId": "1:2809158947469845471",
+  "lastIndexId": "1:2154683131933491783",
+  "lastRelationId": "0:0",
+  "lastSequenceId": "0:0",
+  "modelVersion": 5,
+  "modelVersionParserMinimum": 5,
+  "retiredEntityUids": [],
+  "retiredIndexUids": [],
+  "retiredPropertyUids": [],
+  "retiredRelationUids": [],
+  "version": 1
+}
