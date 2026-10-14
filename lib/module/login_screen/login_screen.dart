@@ -66,7 +66,7 @@ class LoginScreen extends StatelessWidget {
                       onChange: (value) {},
                     ),
                     SizedBox(height: 20),
-                    Container(
+                    SizedBox(
                       width: AppSize.size(context).width * 0.50,
                       child: Obx(() {
                         return AppButton(

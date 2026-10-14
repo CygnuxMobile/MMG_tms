@@ -1,0 +1,5 @@
+- [x] Update Gradle wrapper to 8.12
+- [x] Update AGP and Kotlin versions in `settings.gradle.kts`
+- [x] Update `compileSdk` and `targetSdk` in `app/build.gradle.kts`
+- [x] Update Java compatibility to 17 in `app/build.gradle.kts`
+- [x] Verify build

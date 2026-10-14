@@ -4,7 +4,7 @@ import 'package:mmg_driver/module/splesh_screen/splash_controller.dart';
 import 'package:video_player/video_player.dart';
 
 class SplashScreen extends StatelessWidget {
-  const SplashScreen({Key? key}) : super(key: key);
+  const SplashScreen({super.key});
 
   @override
   Widget build(BuildContext context) {
@@ -16,7 +16,7 @@ class SplashScreen extends StatelessWidget {
 }
 
 class VideoWidget extends StatefulWidget {
-  const VideoWidget({Key? key}) : super(key: key);
+  const VideoWidget({super.key});
 
   @override
   State<VideoWidget> createState() => _VideoWidgetState();
@@ -36,6 +36,8 @@ class _VideoWidgetState extends State<VideoWidget> {
         _controller.setLooping(true);
         _controller.play();
         setState(() {});
+      }).catchError((e) {
+        debugPrint("Splash video load skipped: $e");
       });
   }
 

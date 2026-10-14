@@ -27,7 +27,7 @@ void showConfirmationDialog({
             children: [
               CircleAvatar(
                 radius: 40,
-                backgroundColor: color.withOpacity(0.1),
+                backgroundColor: color.withValues(alpha: 0.1),
                 child: Icon(icon, size: 32, color: color),
               ),
               const SizedBox(height: 16),

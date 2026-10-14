@@ -65,7 +65,7 @@ Widget commonTextField({
           ? Row(
             children: [
               Text(
-                headingText ?? '',
+                headingText,
                 style: AppTextStyle.common(fontSize: 12, color: AppColors.blackColor),
               ),
               SizedBox(width: 2),

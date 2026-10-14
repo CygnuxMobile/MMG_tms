@@ -9,7 +9,7 @@ import '../../config/app_color.dart';
 import '../../widget/app_text_style.dart';
 
 class PodViewScreen extends StatefulWidget {
-  PodViewScreen({super.key});
+  const PodViewScreen({super.key});
 
   @override
   State<PodViewScreen> createState() => _PodViewScreenState();

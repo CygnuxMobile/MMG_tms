@@ -34,8 +34,8 @@ Future<void> _showPermissionDialog(BuildContext context) async {
 }
 
 Future<List<File>?> imagesFromGallery(BuildContext context) async {
-  final List<XFile>? selectedFiles = await ImagePicker().pickMultiImage(imageQuality: 10);
-  if (selectedFiles != null && selectedFiles.isNotEmpty) {
+  final List<XFile> selectedFiles = await ImagePicker().pickMultiImage(imageQuality: 10);
+  if (selectedFiles.isNotEmpty) {
     return selectedFiles.map((file) => File(file.path)).toList();
   }
   return null;
